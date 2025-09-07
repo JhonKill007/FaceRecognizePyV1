@@ -1,0 +1,4 @@
+data/
+# Ignorar archivos de modelos pesados
+modelLBPHFace.xml
+modelEigenFace.xml
